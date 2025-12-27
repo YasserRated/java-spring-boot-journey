@@ -1,2 +1,3 @@
-# java-spring-boot-journey
-A personal learning journey exploring Java Spring Boot
+# Java Spring Boot Journey
+
+This repository documents my learning process with Java Spring Boot.
